@@ -1,0 +1,5 @@
+flask
+gunicorn
+groq
+pillow
+python-dotenv
